@@ -1,0 +1,21 @@
+# Thinking about problem solving. 
+- Understand the problem.
+  - What's the input?
+  - What's the output?
+  - What are the rules?
+
+# Plan a solution.
+- Can i solve it with math, loops, conditions, or string/list?
+- Write the steps in plain english.
+
+# Code it.
+- Translate teh plan into python functions.
+- Start simple, don't complicate it.
+
+# Test it.
+- Try with different inputs.
+- Write small test cases to check the logic.
+  # NOTE:
+  - Using assert is like saying this must be true. or my code is wrong.
+
+
